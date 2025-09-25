@@ -1,0 +1,9 @@
+The react useMemo Hook returns a memoized value.(it's like cashing a value so that it des'nt need to be recalculated).
+
+the use of useMemo hook only run  when one of its dependencies gets updated .
+this can improve the performace of the application . There is one more hoook in react that is called useCallback hook
+ \
+ the use memo and Usecallback hook is similar , the main
+  differnece is useMemo returns a memoized value .
+
+ useCallback returns a memoized function

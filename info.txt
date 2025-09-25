@@ -1,0 +1,29 @@
+Hooks are special Functions , that allows us to use sate and other React features in functional components
+----------------------------------------------------------------------------------------------------------
+
+Earlier , When we used to create react app using functional component, then we did'nt have access to the state management and lifecycle methods
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+So this was the problem with functional Components.
+But after introducing React Hooks from Version 16.8 , we can now use state management and other recat features without writng class components 
+----------------------------------------------------------------------------------------------------------------------------------
+
+Benifits of React Hooks
+
+React hooks simplify the code, improves the readablity reusablity and overall performance of the applications
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Different types of hooks
+
+useState
+useEffect
+useRef
+useMemo
+useCallback
+useContext
+useReducer
+useLayoutEffect
+custom hooks

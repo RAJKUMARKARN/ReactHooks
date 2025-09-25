@@ -1,0 +1,6 @@
+the useEffect Hook allow you to perform side effects in your components.
+
+some example of side effects are:
+* Fetching data from API
+* Directly Updating the DOM 
+* Timer like setTimeout and setInterval

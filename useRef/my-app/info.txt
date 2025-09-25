@@ -1,0 +1,5 @@
+useRef is a Hook that allow us ti create mutable variables, which willnott re- render the component.
+
+---------------------------------------------------------------
+
+useRef is also used  for accessing DOM elements

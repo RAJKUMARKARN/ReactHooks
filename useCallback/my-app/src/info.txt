@@ -1,0 +1,5 @@
+Usecallback is a react Hook that lets you cache a function definition between re-renders
+
+it means , when we use the useCallback Hook , it doesn't create nultiple instance of same function when re-render happens
+
+instead of creating new instances of the function, it provides the cached function on re-render of the component

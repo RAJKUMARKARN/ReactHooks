@@ -1,0 +1,21 @@
+import { useState } from 'react'
+import './App.css'
+import Header from './components/header.jsx'
+
+function App() {
+
+  const [count, setCount] = useState(0)
+  const newFn= (()=>{
+    
+  },[count])
+
+  return (
+    <>
+    <Header newFn={newFn}/>
+     <h1>{count}</h1>
+     <button onClick={()=>setCount(count+1)}>Click Here</button>
+    </>
+  )
+}
+
+export default App
